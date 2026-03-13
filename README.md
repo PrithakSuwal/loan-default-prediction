@@ -52,32 +52,12 @@ See `requirements.txt` for all dependencies.
 - **matplotlib & seaborn** - Data visualization
 - **scipy** - Statistical analysis
 
-## Installation
 
-1. Clone this repository
-2. Create a virtual environment (optional but recommended):
-   ```bash
-   python -m venv env
-   source env/Scripts/activate  # On Windows: env\Scripts\activate
-   ```
-3. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
+## Quick Start
 
-## Usage
-
-Open and run the notebook in Jupyter:
-
-```bash
-jupyter notebook LOANPROJECT.ipynb
-```
-
-Or use JupyterLab:
-
-```bash
-jupyter lab LOANPROJECT.ipynb
-```
+1. Clone the repository
+2. Install dependencies: `pip install -r requirements.txt`
+3. Open the notebook: `jupyter notebook LOANPROJECT.ipynb`
 
 ## Project Structure
 
@@ -98,12 +78,11 @@ jupyter lab LOANPROJECT.ipynb
 
 ## Author
 
+**Prithak Suwal**
+Email:suwalprithak1@gmail.com
 Created as a machine learning case study for loan default prediction.
 
 ## License
 
 This project is open source and available for educational purposes.
 
-## Contact
-
-For questions or contributions, feel free to reach out.
